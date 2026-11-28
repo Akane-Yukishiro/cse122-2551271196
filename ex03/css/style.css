@@ -1,0 +1,64 @@
+@import url("https://fonts.googleapis.com/css2?family=Merriweather:ital,wght@0,400;0,700;1,400&display=swap&subset=vietnamese");
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  font-family: "Merriweather", Georgia, "Times New Roman", serif;
+  background: linear-gradient(180deg, #7ec8e3, #0a5c8a);
+}
+
+.bai-viet {
+  width: 820px;
+  max-width: 100%;
+  padding: 28px;
+  background: rgba(255, 255, 255, 0.95);
+  border-radius: 10px;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.35);
+}
+
+h1 {
+  margin: 0 0 20px;
+  text-align: center;
+  color: #0b3d5c;
+}
+
+.sapo {
+  margin: 0 0 20px;
+  padding: 14px 18px;
+  background: #0b3d5c;
+  color: #ffffff;
+  font-style: italic;
+  line-height: 1.6;
+  border-radius: 6px;
+}
+
+.bai-viet img {
+  float: right;
+  width: 300px;
+  max-width: 40%;
+  margin: 0 0 12px 20px;
+  border-radius: 8px;
+}
+
+.than-bai {
+  margin: 0 0 16px;
+  text-align: justify;
+  line-height: 1.8;
+}
+
+.than-bai::first-letter {
+  float: left;
+  padding: 0.1rem 0.4rem 0 0;
+  font-size: 3rem;
+  font-weight: bold;
+  line-height: 0.85;
+  color: #0b3d5c;
+}
