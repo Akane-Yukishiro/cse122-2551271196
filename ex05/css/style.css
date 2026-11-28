@@ -1,0 +1,60 @@
+body {
+  margin: 0;
+  font-family: "Noto Serif", "Times New Roman", Georgia, serif;
+  font-size: 16px;
+  color: #000;
+  background: #fff;
+}
+
+.page {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 24px;
+}
+
+.company-title {
+  color: #C2185B;
+  font-size: 26px;
+  text-align: center;
+  margin: 0 0 22px;
+}
+
+.layout {
+  display: grid;
+  grid-template-columns: 220px 1fr;
+  gap: 24px;
+}
+
+.col-left img {
+  max-width: 100%;
+  height: auto;
+}
+
+.label {
+  display: inline-block;
+  background: #FFC0CB;
+  color: #000;
+  font-size: 16px;
+  font-weight: bold;
+  padding: 4px 10px;
+  margin: 0;
+}
+
+.col-right ul {
+  line-height: 1.9;
+  margin: 8px 0 20px;
+}
+
+.list-square { list-style-type: square; }
+.list-circle { list-style-type: circle; }
+
+.copyright {
+  color: #0000EE;
+  text-decoration: underline;
+  text-align: center;
+  margin: 0;
+}
+
+@media (max-width: 600px) {
+  .layout { grid-template-columns: 1fr; }
+}
