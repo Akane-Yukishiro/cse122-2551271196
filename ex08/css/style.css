@@ -1,0 +1,106 @@
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 15px;
+  line-height: 1.6;
+  color: #222;
+  background: #ffffff;
+}
+
+.dau-trang {
+  padding: 16px 24px;
+  border-bottom: 3px solid #1668c1;
+}
+
+.dau-trang h1 {
+  margin: 0;
+  color: #1668c1;
+  font-size: 26px;
+}
+
+/* Sidebar + nội dung chính */
+.bo-cuc {
+  display: grid;
+  grid-template-columns: 210px 1fr;
+  gap: 24px;
+  padding: 24px;
+  align-items: start;
+}
+
+.menu {
+  position: sticky;
+  top: 16px;
+  border: 1px solid #c9d8ee;
+  background: #f3f7fc;
+}
+
+.menu ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.menu li + li {
+  border-top: 1px solid #c9d8ee;
+}
+
+.menu a {
+  display: block;
+  padding: 10px 14px;
+  color: #1668c1;
+  text-decoration: none;
+  font-weight: 700;
+}
+
+.menu a:hover {
+  background: #1668c1;
+  color: #ffffff;
+}
+
+/* Chuyên mục */
+.noi-dung section {
+  margin-bottom: 28px;
+  scroll-margin-top: 16px;
+}
+
+.noi-dung h2 {
+  margin: 0 0 12px;
+  padding: 8px 14px;
+  background: #1668c1;
+  color: #ffffff;
+  font-size: 18px;
+}
+
+/* Bài viết: chữ bên trái, ảnh 140px bên phải */
+.bai-viet {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  padding-bottom: 12px;
+  margin-bottom: 12px;
+  border-bottom: 1px dotted #b5b5b5;
+}
+
+.bai-viet h3 {
+  margin: 0 0 4px;
+  color: #1668c1;
+  font-size: 16px;
+}
+
+.bai-viet p {
+  margin: 0;
+}
+
+.bai-viet img {
+  width: 140px;
+  height: auto;
+  flex-shrink: 0;
+}
