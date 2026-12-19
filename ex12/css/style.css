@@ -1,0 +1,119 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  background: #e8eef5 url("../images/Nen.gif") repeat;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.khung-bai {
+  width: 420px;
+  max-width: 100%;
+  padding: 20px;
+  background: rgba(255, 255, 255, 0.94);
+  border-radius: 10px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.25);
+}
+
+/* Tờ lịch bloc */
+.tolich {
+  text-align: center;
+  padding: 16px 10px;
+  background: #FFFFFF;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-family: Georgia, "Times New Roman", serif;
+}
+
+.nam {
+  color: #C62828;
+  font-size: 14px;
+}
+
+.thang {
+  color: #1565C0;
+  font-size: 18px;
+}
+
+.ngay {
+  color: #C62828;
+  font-size: 52px;
+  font-weight: bold;
+  line-height: 1.1;
+}
+
+.thu {
+  color: #1565C0;
+  font-size: 18px;
+}
+
+/* Lời chào */
+.chao {
+  color: #C62828;
+  font-size: 17px;
+  font-style: italic;
+  font-family: Georgia, "Times New Roman", serif;
+  text-align: center;
+  margin: 16px 0;
+}
+
+/* Biểu mẫu */
+#formlich {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  justify-content: center;
+  padding: 14px 10px;
+  border: 2px solid #1565C0;
+  border-radius: 8px;
+}
+
+#formlich label {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  font-size: 15px;
+}
+
+#formlich input {
+  width: 64px;
+  padding: 6px;
+  text-align: center;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: 15px;
+}
+
+#formlich input:last-of-type {
+  width: 76px;
+}
+
+#formlich button {
+  padding: 8px 14px;
+  color: #fff;
+  background: #546E7A;
+  border: none;
+  border-radius: 6px;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+#formlich button:hover {
+  background: #37474F;
+}
+
+.loi {
+  min-height: 18px;
+  margin: 10px 0 0;
+  color: #C62828;
+  font-size: 14px;
+  text-align: center;
+}
