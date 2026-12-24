@@ -1,0 +1,135 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  min-height: 100vh;
+  padding: 32px 16px;
+  background: #080c10;
+  font-family: Arial, Helvetica, sans-serif;
+  color: #e5e7eb;
+}
+
+main { max-width: 800px; margin: 0 auto; text-align: center; }
+
+/* Radio ẩn đi, label đóng vai trò nút bấm */
+input[type="radio"] { position: absolute; opacity: 0; pointer-events: none; }
+
+.khung-anh {
+  width: 100%;
+  max-width: 486px;
+  margin: 0 auto 24px;
+  padding: 20px;
+  background: #1c2226;
+  border-radius: 12px;
+}
+
+.khung-anh img {
+  display: block;
+  max-width: 100%;
+  margin: 0 auto 14px;
+  transition: filter 0.4s, transform 0.4s;
+}
+
+.chu-vang {
+  font-size: 28px;
+  font-style: italic;
+  background: linear-gradient(90deg, #b8860b, #ffe58a, #b8860b);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.thanh-nut {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px 10px;
+}
+
+.thanh-nut label {
+  padding: 11px 17px;
+  background: #1c2226;
+  border: 1px solid #374151;
+  border-radius: 8px;
+  font-size: 15px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.bo-loc { position: absolute; width: 0; height: 0; }
+
+/* Hiệu ứng ảnh theo nút đang chọn */
+#gray:checked ~ .khung-anh img {
+  filter: grayscale(1);
+}
+#xray:checked ~ .khung-anh img {
+  filter: invert(1) grayscale(1);
+}
+#invert:checked ~ .khung-anh img {
+  filter: invert(1);
+}
+#flip-h:checked ~ .khung-anh img {
+  transform: scaleX(-1);
+}
+#flip-v:checked ~ .khung-anh img {
+  transform: scaleY(-1);
+}
+#glow:checked ~ .khung-anh img {
+  filter: drop-shadow(0 0 14px #ffd700);
+}
+#shadow:checked ~ .khung-anh img {
+  filter: drop-shadow(6px 6px 8px rgba(0, 0, 0, 0.8));
+}
+#bold-shadow:checked ~ .khung-anh img {
+  filter: drop-shadow(8px 8px 0 #000);
+}
+#drop-shadow:checked ~ .khung-anh img {
+  filter: drop-shadow(18px 18px 6px rgba(0, 0, 0, 0.6));
+}
+#blur:checked ~ .khung-anh img {
+  filter: blur(3px);
+}
+#wave:checked ~ .khung-anh img {
+  filter: url(#song);
+  transform: skewX(6deg);
+}
+#mask:checked ~ .khung-anh img {
+  filter: contrast(1.8) brightness(0.85);
+}
+#alpha:checked ~ .khung-anh img {
+  filter: opacity(0.4);
+}
+
+/* Nút đang chọn sáng xanh */
+#gray:checked ~ .thanh-nut label[for="gray"],
+#xray:checked ~ .thanh-nut label[for="xray"],
+#invert:checked ~ .thanh-nut label[for="invert"],
+#flip-h:checked ~ .thanh-nut label[for="flip-h"],
+#flip-v:checked ~ .thanh-nut label[for="flip-v"],
+#glow:checked ~ .thanh-nut label[for="glow"],
+#shadow:checked ~ .thanh-nut label[for="shadow"],
+#bold-shadow:checked ~ .thanh-nut label[for="bold-shadow"],
+#drop-shadow:checked ~ .thanh-nut label[for="drop-shadow"],
+#blur:checked ~ .thanh-nut label[for="blur"],
+#wave:checked ~ .thanh-nut label[for="wave"],
+#mask:checked ~ .thanh-nut label[for="mask"],
+#alpha:checked ~ .thanh-nut label[for="alpha"] {
+  background: #0d6efd;
+  border-color: #0d6efd;
+}
+
+/* Viền khi chọn bằng bàn phím */
+#gray:focus-visible ~ .thanh-nut label[for="gray"],
+#xray:focus-visible ~ .thanh-nut label[for="xray"],
+#invert:focus-visible ~ .thanh-nut label[for="invert"],
+#flip-h:focus-visible ~ .thanh-nut label[for="flip-h"],
+#flip-v:focus-visible ~ .thanh-nut label[for="flip-v"],
+#glow:focus-visible ~ .thanh-nut label[for="glow"],
+#shadow:focus-visible ~ .thanh-nut label[for="shadow"],
+#bold-shadow:focus-visible ~ .thanh-nut label[for="bold-shadow"],
+#drop-shadow:focus-visible ~ .thanh-nut label[for="drop-shadow"],
+#blur:focus-visible ~ .thanh-nut label[for="blur"],
+#wave:focus-visible ~ .thanh-nut label[for="wave"],
+#mask:focus-visible ~ .thanh-nut label[for="mask"],
+#alpha:focus-visible ~ .thanh-nut label[for="alpha"] {
+  outline: 2px solid #ffd700;
+}
